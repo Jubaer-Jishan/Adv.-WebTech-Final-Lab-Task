@@ -1,0 +1,22 @@
+.stat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-muted);
+  color: var(--text-color);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.stat-label {
+  color: var(--muted-color);
+  font-weight: 600;
+}
+
+.stat-value {
+  color: var(--text-color);
+}

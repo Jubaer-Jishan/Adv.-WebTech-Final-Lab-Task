@@ -1,0 +1,87 @@
+:root {
+  --primary-color: #2563eb;
+  --secondary-color: #64748b;
+  --bg-color: #f8fafc;
+  --text-color: #0f172a;
+  --surface-color: #ffffff;
+  --surface-muted: #f8fafc;
+  --border-color: #e2e8f0;
+  --muted-color: #64748b;
+  --chip-bg: #f1f5f9;
+  --chip-hover: #e2e8f0;
+  --spinner-track: #e2e8f0;
+  --shadow-elev: 0 16px 32px -24px rgba(15, 23, 42, 0.4);
+  --shadow-soft: 0 12px 28px -22px rgba(15, 23, 42, 0.35);
+  --focus-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  --warning-bg: #fef9c3;
+  --warning-border: #facc15;
+  --warning-text: #92400e;
+  --spacing: 16px;
+}
+
+.theme-light {
+  --primary-color: #2563eb;
+  --secondary-color: #64748b;
+  --bg-color: #f8fafc;
+  --text-color: #0f172a;
+  --surface-color: #ffffff;
+  --surface-muted: #f8fafc;
+  --border-color: #e2e8f0;
+  --muted-color: #64748b;
+  --chip-bg: #f1f5f9;
+  --chip-hover: #e2e8f0;
+  --spinner-track: #e2e8f0;
+  --shadow-elev: 0 16px 32px -24px rgba(15, 23, 42, 0.4);
+  --shadow-soft: 0 12px 28px -22px rgba(15, 23, 42, 0.35);
+  --focus-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  --warning-bg: #fef9c3;
+  --warning-border: #facc15;
+  --warning-text: #92400e;
+}
+
+.theme-dark {
+  --primary-color: #60a5fa;
+  --secondary-color: #94a3b8;
+  --bg-color: #0f172a;
+  --text-color: #e2e8f0;
+  --surface-color: #111827;
+  --surface-muted: #1f2937;
+  --border-color: #1e293b;
+  --muted-color: #94a3b8;
+  --chip-bg: #1f2937;
+  --chip-hover: #334155;
+  --spinner-track: #1e293b;
+  --shadow-elev: 0 16px 32px -24px rgba(15, 23, 42, 0.7);
+  --shadow-soft: 0 12px 28px -22px rgba(15, 23, 42, 0.7);
+  --focus-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+  --warning-bg: #78350f;
+  --warning-border: #f59e0b;
+  --warning-text: #fde68a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 2);
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}

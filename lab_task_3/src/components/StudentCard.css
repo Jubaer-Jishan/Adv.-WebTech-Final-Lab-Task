@@ -1,0 +1,98 @@
+.student-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--surface-color);
+  box-shadow: var(--shadow-elev);
+  border: 1px solid var(--border-color);
+}
+
+.student-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+}
+
+.student-body {
+  display: grid;
+  gap: 12px;
+}
+
+.student-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.student-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.favorite-button {
+  border: 1px solid var(--border-color);
+  background: var(--surface-muted);
+  color: var(--muted-color);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.favorite-button.active {
+  border-color: var(--warning-border);
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.remove-button {
+  border: 1px solid #fca5a5;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  border-color: #f87171;
+}
+
+.student-name {
+  margin: 0;
+  font-size: 20px;
+  color: var(--text-color);
+}
+
+.student-meta {
+  margin: 4px 0 0;
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.student-courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .student-card {
+    grid-template-columns: 1fr;
+  }
+
+  .student-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
