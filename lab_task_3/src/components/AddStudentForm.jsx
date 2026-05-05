@@ -62,7 +62,7 @@ function AddStudentForm() {
     const newStudent = {
       name: formValues.name.trim(),
       id: formValues.id.trim(),
-      avatar: 'https://i.pravatar.cc/150?img=64',
+      avatar: 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f464.svg',
       gpa: Number(formValues.gpa),
       major: formValues.major.trim(),
       courses: formValues.courses

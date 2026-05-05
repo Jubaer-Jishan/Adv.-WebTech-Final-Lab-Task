@@ -19,6 +19,7 @@ function App() {
 
   useEffect(() => {
     if (students.length > 0) {
+      setLoading(false)
       return undefined
     }
 
